@@ -36,6 +36,6 @@ Lots of competition other people who are making simlar app or other apps that ex
     a. Number of aplications by area 
     b. Applications approved/rejected 
     c. Applications over time 
-    d. Most active areas of Bristol
-<img width="1270" height="718" alt="image" src="https://github.com/user-attachments/assets/5891d4f7-e090-49b2-944f-9209dd58fcc3" />
-
+    d. Most active areas ofBristol
+## Context Diagram
+<img width="481" height="350" alt="Screenshot 2026-12-05 at 15 44 42" src="https://github.com/user-attachments/assets/e05180d7-2fe1-4c3d-b185-d2500ba5e190" />
